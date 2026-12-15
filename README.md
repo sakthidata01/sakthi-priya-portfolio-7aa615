@@ -1,6 +1,6 @@
 # Sakthi Priya — Personal Portfolio
 
-A single-page personal portfolio for **Sakthi Priya**, a second-year B.Tech Information Technology student at St. Joseph's Institute of Technology, Chennai. It uses a black-and-gold design with golden light sweeps, drifting gold dust and an abstract geometric illustration in the hero.
+A single-page personal portfolio for **Sakthi Priya**, a second-year B.Tech Information Technology student at St. Joseph's Institute of Technology, Chennai. It uses a black-and-gold design with golden light sweeps and drifting gold dust. The hero is text-only, with the name and introduction on the left.
 
 ## Sections
 

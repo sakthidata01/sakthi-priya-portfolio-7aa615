@@ -4,9 +4,9 @@
 A static, single-page personal portfolio for Sakthi Priya (B.Tech IT student). The owner requires that it stay **plain HTML/CSS/vanilla JS** so it can be hosted on Amazon S3 static website hosting. Do not add a framework, bundler, backend, database, auth or server-side rendering.
 
 ## Files
-- `index.html`: all content and markup. Icons are an inline SVG `<symbol>` sprite at the top of `<body>` (`<use href="#i-…">`). Project thumbnails and the hero illustration are inline SVG.
+- `index.html`: all content and markup. Icons are an inline SVG `<symbol>` sprite at the top of `<body>` (`<use href="#i-…">`). Project thumbnails are inline SVG. The hero is text-only, aligned left with the right side left open.
 - `style.css`: the design system is in the `:root` variables (black `#000` background, gold `#f5c56b` accent, Schibsted Grotesk headings and Figtree body text). Sections follow the page order, and responsive rules are grouped at the end.
-- `script.js`: a single IIFE with no dependencies. It handles the nav scrolled state, the mobile menu, active-link tracking, IntersectionObserver reveals, the project "Learn More" toggles, copy-email, the resume `<dialog>` and the gold-dust canvas.
+- `script.js`: a single IIFE with no dependencies. It handles the nav scrolled state, the mobile menu, active-link tracking, IntersectionObserver reveals, the resume `<dialog>` and the gold-dust canvas.
 - `assets/`: the resume PDF, Devicon skill SVGs and the favicon.
 
 ## Conventions and decisions

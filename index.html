@@ -69,8 +69,8 @@
         <a href="#contact" class="nav__link">Contact</a>
       </nav>
 
-      <!-- EDIT: email address used by the "Let's Connect" button -->
-      <a href="mailto:ssakthi200720@gmail.com?subject=Hello%20Sakthi%20Priya" class="btn btn--outline btn--nav">Let's Connect</a>
+      <!-- EDIT: LinkedIn profile used by the "Let's Connect" button -->
+      <a href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" class="btn btn--outline btn--nav">Let's Connect</a>
 
       <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span><span></span>
@@ -84,9 +84,9 @@
         <a href="#projects" class="mobile-menu__link">Projects</a>
         <a href="#contact" class="mobile-menu__link">Contact</a>
       </nav>
-      <a href="mailto:ssakthi200720@gmail.com?subject=Hello%20Sakthi%20Priya" class="btn btn--solid mobile-menu__cta">
+      <a href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" class="btn btn--solid mobile-menu__cta">
         Let's Connect
-        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
       </a>
     </div>
   </header>
@@ -157,96 +157,6 @@
             <li><a class="social" href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
             <li><a class="social" href="mailto:ssakthi200720@gmail.com" aria-label="Send an email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
           </ul>
-        </div>
-
-        <!-- Abstract geometric illustration -->
-        <div class="hero__visual" data-reveal style="--d:.2s" aria-hidden="true">
-          <div class="art">
-            <svg class="art__svg" viewBox="0 0 500 560">
-              <defs>
-                <radialGradient id="artGlow" cx="50%" cy="50%" r="50%">
-                  <stop offset="0" stop-color="#F5C56B" stop-opacity=".38"/>
-                  <stop offset=".45" stop-color="#B9822F" stop-opacity=".12"/>
-                  <stop offset="1" stop-color="#000" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="artPanel" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#17120a"/>
-                  <stop offset=".5" stop-color="#070605"/>
-                  <stop offset="1" stop-color="#120d06"/>
-                </linearGradient>
-                <linearGradient id="artLine" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#FCE3A1"/>
-                  <stop offset="1" stop-color="#C98F35"/>
-                </linearGradient>
-                <linearGradient id="orbitLine" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#F5C56B" stop-opacity="0"/>
-                  <stop offset=".35" stop-color="#F5C56B" stop-opacity=".9"/>
-                  <stop offset=".7" stop-color="#F5C56B" stop-opacity=".25"/>
-                  <stop offset="1" stop-color="#F5C56B" stop-opacity="0"/>
-                </linearGradient>
-                <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3.2" result="b"/>
-                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-                </filter>
-                <path id="orbitA" d="M40 280 a210 108 0 1 0 420 0 a210 108 0 1 0 -420 0"/>
-                <path id="orbitB" d="M70 280 a180 150 0 1 0 360 0 a180 150 0 1 0 -360 0"/>
-              </defs>
-
-              <rect x="20" y="20" width="460" height="520" rx="28" fill="url(#artPanel)"/>
-              <rect x="20.5" y="20.5" width="459" height="519" rx="27.5" fill="none" stroke="#F5C56B" stroke-opacity=".16"/>
-              <circle cx="250" cy="280" r="230" fill="url(#artGlow)"/>
-
-              <!-- light streaks in panel corners -->
-              <path d="M40 120 C 110 70 170 52 250 40" stroke="url(#artLine)" stroke-opacity=".35" fill="none"/>
-              <path d="M460 470 C 400 510 330 525 260 530" stroke="url(#artLine)" stroke-opacity=".3" fill="none"/>
-
-              <!-- orbits -->
-              <g transform="rotate(-24 250 280)">
-                <use href="#orbitA" fill="none" stroke="url(#orbitLine)" stroke-width="1.6"/>
-                <circle r="5" fill="#FCE3A1" filter="url(#softGlow)">
-                  <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbitA"/></animateMotion>
-                </circle>
-              </g>
-              <g transform="rotate(38 250 280)">
-                <use href="#orbitB" fill="none" stroke="url(#orbitLine)" stroke-width="1.1" stroke-opacity=".8"/>
-                <circle r="3.5" fill="#F5C56B" filter="url(#softGlow)">
-                  <animateMotion dur="19s" repeatCount="indefinite" begin="-6s"><mpath href="#orbitB"/></animateMotion>
-                </circle>
-              </g>
-
-              <!-- geometric crystal -->
-              <g class="art__crystal" stroke="url(#artLine)" fill="none" stroke-linejoin="round">
-                <polygon points="250,160 353.9,220 353.9,340 250,400 146.1,340 146.1,220" stroke-width="1.8"/>
-                <polygon points="250,160 353.9,340 146.1,340" stroke-width=".9" stroke-opacity=".55"/>
-                <polygon points="250,400 146.1,220 353.9,220" stroke-width=".9" stroke-opacity=".55"/>
-                <polygon points="250,220 302,250 302,310 250,340 198,310 198,250" stroke-width="1.2" fill="#F5C56B" fill-opacity=".05"/>
-                <path d="M250 160 V220 M353.9 220 L302 250 M353.9 340 L302 310 M250 400 V340 M146.1 340 L198 310 M146.1 220 L198 250" stroke-width=".9" stroke-opacity=".7"/>
-                <g fill="#FCE3A1" stroke="none">
-                  <circle cx="250" cy="160" r="4"/><circle cx="353.9" cy="220" r="4"/><circle cx="353.9" cy="340" r="4"/>
-                  <circle cx="250" cy="400" r="4"/><circle cx="146.1" cy="340" r="4"/><circle cx="146.1" cy="220" r="4"/>
-                  <circle cx="250" cy="220" r="2.6"/><circle cx="302" cy="250" r="2.6"/><circle cx="302" cy="310" r="2.6"/>
-                  <circle cx="250" cy="340" r="2.6"/><circle cx="198" cy="310" r="2.6"/><circle cx="198" cy="250" r="2.6"/>
-                </g>
-              </g>
-              <g class="art__core">
-                <circle cx="250" cy="280" r="26" fill="#F5C56B" fill-opacity=".12"/>
-                <circle cx="250" cy="280" r="12" fill="#FCE3A1" filter="url(#softGlow)"/>
-              </g>
-
-              <!-- sparkles -->
-              <g fill="#F5C56B" class="art__stars">
-                <circle cx="88" cy="96" r="1.6"/><circle cx="420" cy="80" r="2"/><circle cx="440" cy="210" r="1.2"/>
-                <circle cx="70" cy="420" r="1.4"/><circle cx="405" cy="455" r="1.8"/><circle cx="120" cy="500" r="1.1"/>
-                <circle cx="330" cy="110" r="1.2"/><circle cx="180" cy="70" r="1"/><circle cx="460" cy="360" r="1.3"/>
-              </g>
-              <path class="art__twinkle" d="M412 132 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" fill="#FCE3A1"/>
-              <path class="art__twinkle art__twinkle--2" d="M92 336 l2.2 6.6 6.6 2.2 -6.6 2.2 -2.2 6.6 -2.2 -6.6 -6.6 -2.2 6.6 -2.2z" fill="#FCE3A1"/>
-            </svg>
-
-            <div class="chip chip--a"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg> Code</div>
-            <div class="chip chip--b"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Cloud</div>
-            <div class="chip chip--c"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> Create</div>
-          </div>
         </div>
       </div>
 
@@ -445,25 +355,10 @@
             <div class="project__body">
               <p class="project__cat">Cloud Computing / Web Development</p>
               <h3 class="project__name">CloudLearn</h3>
-              <p class="project__overview">A beginner-friendly cloud computing learning website designed to introduce cloud fundamentals and essential AWS services.</p>
+              <p class="project__overview">A beginner-friendly website for learning cloud and AWS basics.</p>
               <ul class="project__tech" aria-label="Technologies used">
                 <li>HTML</li><li>CSS</li><li>JavaScript</li>
               </ul>
-
-              <button class="project__toggle" aria-expanded="false" aria-controls="p1-more">
-                Learn More <svg aria-hidden="true"><use href="#i-chevron"/></svg>
-              </button>
-              <div class="project__more" id="p1-more">
-                <div class="project__more-inner">
-                  <h4>Key Features</h4>
-                  <ul class="features">
-                    <li>Cloud computing fundamentals</li>
-                    <li>AWS services learning section</li>
-                    <li>Practice and knowledge checks</li>
-                    <li>Educational resources</li>
-                  </ul>
-                </div>
-              </div>
 
               <div class="project__actions">
                 <a href="https://github.com/sakthidata01/CloudLearn" target="_blank" rel="noopener" class="btn btn--sm btn--outline"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -505,25 +400,10 @@
             <div class="project__body">
               <p class="project__cat">Cybersecurity / Database Security</p>
               <h3 class="project__name">SecureBank</h3>
-              <p class="project__overview">A banking security demonstration project exploring SQL injection vulnerabilities and the importance of secure database interactions.</p>
+              <p class="project__overview">A banking demo showing SQL injection and secure database queries.</p>
               <ul class="project__tech" aria-label="Technologies used">
                 <li>SQL</li><li>Python</li><li>SQLite</li>
               </ul>
-
-              <button class="project__toggle" aria-expanded="false" aria-controls="p2-more">
-                Learn More <svg aria-hidden="true"><use href="#i-chevron"/></svg>
-              </button>
-              <div class="project__more" id="p2-more">
-                <div class="project__more-inner">
-                  <h4>Key Features</h4>
-                  <ul class="features">
-                    <li>Demonstrates how SQL injection attacks work</li>
-                    <li>Detects malicious input in login and queries</li>
-                    <li>Prevents unauthorized access to account data</li>
-                    <li>Compares unsafe queries with parameterized queries</li>
-                  </ul>
-                </div>
-              </div>
 
               <div class="project__actions">
                 <a href="https://github.com/sakthidata01/leak_detection" target="_blank" rel="noopener" class="btn btn--sm btn--outline"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -570,25 +450,10 @@
             <div class="project__body">
               <p class="project__cat">Database Management</p>
               <h3 class="project__name">Data Redundancy Management System</h3>
-              <p class="project__overview">A student data management project demonstrating database storage and redundancy-related concepts.</p>
+              <p class="project__overview">A student data system that demonstrates database redundancy.</p>
               <ul class="project__tech" aria-label="Technologies used">
                 <li>Python</li><li>Streamlit</li><li>SQLite</li>
               </ul>
-
-              <button class="project__toggle" aria-expanded="false" aria-controls="p3-more">
-                Learn More <svg aria-hidden="true"><use href="#i-chevron"/></svg>
-              </button>
-              <div class="project__more" id="p3-more">
-                <div class="project__more-inner">
-                  <h4>Key Features</h4>
-                  <ul class="features">
-                    <li>Student records management</li>
-                    <li>SQLite database</li>
-                    <li>Structured data storage</li>
-                    <li>Database operations and record management</li>
-                  </ul>
-                </div>
-              </div>
 
               <div class="project__actions">
                 <a href="https://github.com/sakthidata01/CodeAlpha_Data_Redundancy" target="_blank" rel="noopener" class="btn btn--sm btn--outline"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
@@ -631,26 +496,10 @@
             <div class="project__body">
               <p class="project__cat">Artificial Intelligence / Cloud Computing</p>
               <h3 class="project__name">SkillPath AI</h3>
-              <p class="project__overview">An AI-powered learning companion that turns a student's goals and current skills into a personalised, week-by-week learning roadmap — hosted on serverless cloud infrastructure.</p>
+              <p class="project__overview">An AI tool that builds a personalised learning roadmap.</p>
               <ul class="project__tech" aria-label="Technologies used">
                 <li>Python</li><li>JavaScript</li><li>AWS Lambda</li><li>Amazon S3</li>
               </ul>
-
-              <button class="project__toggle" aria-expanded="false" aria-controls="p4-more">
-                Learn More <svg aria-hidden="true"><use href="#i-chevron"/></svg>
-              </button>
-              <div class="project__more" id="p4-more">
-                <div class="project__more-inner">
-                  <h4>Key Features (planned)</h4>
-                  <ul class="features">
-                    <li>Personalised roadmaps from goals and skill level</li>
-                    <li>Curated free learning resources for each topic</li>
-                    <li>Weekly progress tracking and streaks</li>
-                    <li>Serverless deployment on AWS (Lambda + S3)</li>
-                  </ul>
-                  <p class="project__note">Currently designing the recommendation logic and building the first prototype.</p>
-                </div>
-              </div>
 
               <div class="project__actions">
                 <a href="https://github.com/sakthidata01" target="_blank" rel="noopener" class="btn btn--sm btn--outline"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Follow on GitHub</a>
@@ -663,7 +512,7 @@
     </section>
 
     <!-- ================= CONTACT ================= -->
-    <section class="section" id="contact">
+    <section class="section section--contact" id="contact">
       <div class="container">
         <header class="section__head" data-reveal>
           <p class="eyebrow">Contact</p>
@@ -672,29 +521,11 @@
         </header>
 
         <!-- EDIT: update the LinkedIn, GitHub and email links below if they change -->
-        <div class="contact__grid">
-          <article class="contact-card" data-reveal>
-            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></span>
-            <h3>LinkedIn</h3>
-            <p>Connect with me professionally.</p>
-            <a href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" class="btn btn--outline btn--block">Visit LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-          </article>
-
-          <article class="contact-card" data-reveal style="--d:.1s">
-            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-github"/></svg></span>
-            <h3>GitHub</h3>
-            <p>Explore my projects and coding journey.</p>
-            <a href="https://github.com/sakthidata01" target="_blank" rel="noopener" class="btn btn--outline btn--block">Explore GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-          </article>
-
-          <article class="contact-card contact-card--featured" data-reveal style="--d:.2s">
-            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
-            <h3>Email</h3>
-            <p>Have an opportunity or want to say hello?</p>
-            <a href="mailto:ssakthi200720@gmail.com?subject=Hello%20Sakthi%20Priya" class="btn btn--solid btn--block">Send Me an Email<svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
-            <button type="button" class="copy-email" data-copy="ssakthi200720@gmail.com">ssakthi200720@gmail.com <span class="copy-email__hint">Copy</span></button>
-          </article>
-        </div>
+        <ul class="contact__links" data-reveal style="--d:.1s" aria-label="Contact links">
+          <li><a href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+          <li><a href="mailto:ssakthi200720@gmail.com?subject=Hello%20Sakthi%20Priya" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+          <li><a href="https://github.com/sakthidata01" target="_blank" rel="noopener" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -707,11 +538,6 @@
         <span class="logo__text">Sakthi<span class="logo__dot">.</span></span>
       </a>
       <p class="footer__tagline">Designed with curiosity. Built with creativity.</p>
-      <ul class="socials socials--sm" aria-label="Social profiles">
-        <li><a class="social" href="https://github.com/sakthidata01" target="_blank" rel="noopener" aria-label="GitHub profile"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
-        <li><a class="social" href="https://www.linkedin.com/in/sakthi-priya-s-91a576383" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
-        <li><a class="social" href="mailto:ssakthi200720@gmail.com" aria-label="Send an email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
-      </ul>
     </div>
     <p class="footer__copy">© 2026 SAKTHI PRIYA. All rights reserved.</p>
   </footer>

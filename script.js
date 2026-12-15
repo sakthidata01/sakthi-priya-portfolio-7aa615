@@ -98,36 +98,6 @@
     revealEls.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
-  /* ---------- Project "Learn More" toggles ---------- */
-  document.querySelectorAll(".project__toggle").forEach(function (btn) {
-    var panel = document.getElementById(btn.getAttribute("aria-controls"));
-    if (!panel) return;
-    btn.addEventListener("click", function () {
-      var open = btn.getAttribute("aria-expanded") !== "true";
-      btn.setAttribute("aria-expanded", String(open));
-      panel.classList.toggle("is-open", open);
-      btn.firstChild.nodeValue = open ? "Show Less " : "Learn More ";
-    });
-  });
-
-  /* ---------- Copy email ---------- */
-  document.querySelectorAll("[data-copy]").forEach(function (btn) {
-    var hint = btn.querySelector(".copy-email__hint");
-    btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy");
-      var done = function () {
-        if (!hint) return;
-        hint.textContent = "Copied!";
-        setTimeout(function () { hint.textContent = "Copy"; }, 1800);
-      };
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(done, function () { window.location.href = "mailto:" + text; });
-      } else {
-        window.location.href = "mailto:" + text;
-      }
-    });
-  });
-
   /* ---------- Resume viewer ---------- */
   var dialog = document.getElementById("resumeDialog");
   var frame = dialog ? dialog.querySelector(".resume__frame") : null;
